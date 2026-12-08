@@ -1,0 +1,44 @@
+{
+  "name": "portkill",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to inspect listening TCP ports with their project directory and safely free them",
+  "type": "module",
+  "bin": {
+    "portkill": "bin/portkill.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "port",
+    "ports",
+    "kill",
+    "cli",
+    "lsof",
+    "ss",
+    "tcp",
+    "developer-tools"
+  ],
+  "author": "rfc1180 <249310609+rfc1180@users.noreply.github.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rfc1180/portkill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rfc1180/portkill/issues"
+  },
+  "homepage": "https://github.com/rfc1180/portkill#readme"
+}
